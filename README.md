@@ -1,0 +1,1 @@
+# kensko_mobile
